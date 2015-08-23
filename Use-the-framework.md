@@ -25,7 +25,7 @@ There are 5 tile colors:
 * red-tile
 * green-tile
 * yellow-tile
-* purple-tile
+* purple-tile   
 The meaning of these classes is obvious: change the color of the tile by the color named in the first part the the class.
 
 Example of code:
